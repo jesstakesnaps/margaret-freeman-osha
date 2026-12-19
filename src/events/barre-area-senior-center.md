@@ -1,5 +1,5 @@
 ---
-title: Barre Area Senior Center
+title: Author Talk
 date: 2027-02-01T12:15:00.000-05:00
 location: Barre Area Senior Center
 city: Barre, VT
