@@ -2,7 +2,7 @@
 title: Blodgett Farm Barn
 medium: Pencil
 year: 2021
-featured: true
+featured: false
 image: /assets/images/blodgettt-barn.png
 description: >
   The Blodgetts built this barn, and the family has kept it for three
