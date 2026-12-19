@@ -2,7 +2,7 @@
 title: West Brookfield Barn
 medium: Colored Pencil on Paper
 year: 2020
-featured: true
+featured: false
 image: /assets/images/west-brookfield-website.png
 description: The West Brookfield Barn is the featured sketch on the cover of A
   Farmhouse Notebook! I photographed this barn the fall before it collapsed
