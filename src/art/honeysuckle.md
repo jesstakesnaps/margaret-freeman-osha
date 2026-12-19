@@ -2,7 +2,7 @@
 title: Honeysuckle
 medium: Colored Pencil
 year: ""
-featured: true
+featured: false
 image: /assets/images/honeysuckle.png
 description: "The Northfield farmhouse I grew up at had the most beautiful
   purple Columbine. My mother called them Honeysuckles, an old-fashioned common
